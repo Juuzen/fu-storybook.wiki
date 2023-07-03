@@ -1,1 +1,1 @@
-Welcome to the fu-storybook wiki!
+Welcome to Storybook Wiki!
